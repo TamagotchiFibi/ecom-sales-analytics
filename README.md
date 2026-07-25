@@ -5,7 +5,6 @@
 ![pandas](https://img.shields.io/badge/pandas-3.0-150458?logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-3.10-11557C)
 ![Excel](https://img.shields.io/badge/Excel-формулы-217346?logo=microsoftexcel&logoColor=white)
-![status](https://img.shields.io/badge/status-completed-brightgreen)
 
 Работа состоит из трех частей: аналитический отчет по продажам, воспроизводимый пайплайн обработки данных на Python и расчет цены с оценкой маржинальности и конкурентности.
 
